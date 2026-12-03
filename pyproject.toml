@@ -1,14 +1,14 @@
 [build-system]
-requires = ["setuptools>=64"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "portname"
-version = "1.1.1"
+version = "1.1.2"
 description = "Rename PipeWire/ALSA audio ports as they appear in Sound Settings"
 readme = "README.md"
-license = {file = "LICENSE"}
-requires-python = ">=3.8"
+license = "MIT"
+requires-python = ">=3.9"
 dependencies = []
 keywords = ["pipewire", "alsa", "audio", "pulseaudio", "linux", "rename"]
 classifiers = [
