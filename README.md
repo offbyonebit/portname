@@ -1,5 +1,9 @@
 # Portname: Rename Audio Ports on Linux
 
+[![CI](https://github.com/offbyonebit/portname/actions/workflows/ci.yml/badge.svg)](https://github.com/offbyonebit/portname/actions/workflows/ci.yml)
+
+![Portname GTK3 GUI](docs/media/gui.png)
+
 Ever wished you could change "Line Out" to "JBL Headset" or "Headphones" to "Pebble Speakers" in your Sound Settings? Now you can.
 
 **Portname** lets you rename the audio input/output ports that appear in your system's Sound Settings panel. Works with PipeWire and ALSA on any Linux distribution, for both built-in sound cards and USB audio devices.
